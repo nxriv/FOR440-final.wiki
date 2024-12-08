@@ -270,4 +270,7 @@ java Log4ShellHunter
 3. **Safe Environment**:
    Perform this in a controlled and authorized lab setup.
 
+4. **Credits**:
+   Credit to https://github.com/philsmart for the vulnerable web application used in this demonstration.
+
 ---
