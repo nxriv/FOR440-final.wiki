@@ -45,9 +45,9 @@ source ~/.bashrc
 
 2. **Download Vulnerable WebApp**:
    Obtain the vulnerable web application. We will be using this one from philsmart:
-   ```bash
-   wget https://github.com/philsmart/vulnerable-webapp/releases/download/v1.5.1/vulnerable-webapp-1.5.1.jar
-   ```
+```bash
+wget https://github.com/philsmart/vulnerable-webapp/releases/download/v1.5.1/vulnerable-webapp-1.5.1.jar
+```
 
 3. **Run the Web Application**:
    Start the application with LDAP support enabled:
@@ -58,9 +58,9 @@ java -Dspring.profiles.active=ldap -jar <APP>.jar
 
 4. **Verify the WebApp**:
    Access the web application in a browser:
-   ```
-   http://<victim_machine_ip>:8080/
-   ```
+```
+http://<victim_machine_ip>:8080/
+```
    Use the default credentials: `jblogs` / `pa55word`.
 
 ---
@@ -69,20 +69,20 @@ java -Dspring.profiles.active=ldap -jar <APP>.jar
 
 1. **Install Java and Maven**:
    Ensure Java and Maven are installed:
-   ```bash
-   sudo apt update
-   sudo apt install openjdk-17-jdk maven -y
-   java -version
-   mvn -version
-   ```
+```bash
+sudo apt update
+sudo apt install openjdk-17-jdk maven -y
+java -version
+mvn -version
+```
 
 2. **Clone Marshalsec**:
    Clone the repository and build the malicious LDAP server:
-   ```bash
-   git clone https://github.com/mbechler/marshalsec.git
-   cd marshalsec
-   mvn clean package -DskipTests
-   ```
+```bash
+git clone https://github.com/mbechler/marshalsec.git
+cd marshalsec
+mvn clean package -DskipTests
+```
 
    If it errors, make sure the -DskipTests flag is recognized properly, it is case sensitive.
 
