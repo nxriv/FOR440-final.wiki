@@ -245,7 +245,7 @@ public class Log4ShellHunter {
 }
 ```
 
-   The source code can also be found here.
+   The source code can also be found [here](https://github.com/nxriv/FOR440-final/blob/main/Log4ShellHunter.java).
 
    We'll now compile and run this .java file:
 ```bash
