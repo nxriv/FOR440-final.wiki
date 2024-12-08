@@ -11,7 +11,7 @@
 2. **Kali Attacker Machine**
    - Marshalsec for hosting a malicious LDAP server.
    - Java 8 or higher.
-   - Python for hosting payloads.
+   - Python for http server.
 
 3. **Network Setup**
    - Both machines should be on the same network or able to communicate with each other.
