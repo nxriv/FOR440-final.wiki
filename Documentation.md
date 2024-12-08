@@ -254,6 +254,7 @@ java Log4ShellHunter
 ```
 
    If successful our output should look like this.
+
 ![](https://files.catbox.moe/oq4ex2.png)
 
 ---
